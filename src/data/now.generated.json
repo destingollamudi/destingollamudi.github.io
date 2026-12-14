@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-11T15:18:30.844Z",
+  "updatedAt": "2026-12-14T14:22:58.173Z",
   "music": null,
   "films": [
+    {
+      "title": "Batman Begins",
+      "year": "2005",
+      "stars": "★★★★½",
+      "rewatch": false,
+      "review": "It’s not who I am underneath, but what I do that defines me",
+      "url": "https://letterboxd.com/destingollamudi/film/batman-begins/",
+      "image": "https://a.ltrbxd.com/resized/film-poster/5/1/7/8/4/51784-batman-begins-0-600-0-900-crop.jpg?v=f090edc352",
+      "watchedAt": "2026-12-13"
+    },
+    {
+      "title": "The Dark Knight",
+      "year": "2008",
+      "stars": "★★★★",
+      "rewatch": false,
+      "review": "WHY SO SERIOUS???",
+      "url": "https://letterboxd.com/destingollamudi/film/the-dark-knight/",
+      "image": "https://a.ltrbxd.com/resized/sm/upload/78/y5/zg/ej/oefdD26aey8GPdx7Rm45PNncJdU-0-600-0-900-crop.jpg?v=2d0ce4be25",
+      "watchedAt": "2026-11-13"
+    },
     {
       "title": "Clayface",
       "year": "2026",
