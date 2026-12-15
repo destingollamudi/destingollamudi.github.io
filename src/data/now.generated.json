@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:22:58.173Z",
+  "updatedAt": "2026-12-15T14:03:20.546Z",
   "music": null,
   "films": [
     {
@@ -85,21 +85,21 @@
   ],
   "reading": [
     {
-      "title": "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
-      "author": "Martin Kleppmann",
-      "stars": null,
-      "review": null,
-      "url": "https://hardcover.app/books/designing-data-intensive-applications",
-      "image": "https://assets.hardcover.app/edition/30680667/76334519f991752abcc819a7fc68b335aec0876a.jpeg",
-      "finishedAt": null
-    },
-    {
       "title": "Confessions by Saint Augustine, Pine-Coffin, R. S. (2002) Paperback",
       "author": "Augustine of Hippo",
       "stars": null,
       "review": null,
       "url": "https://hardcover.app/books/confessions-by-saint-augustine-pine-coffin-r-s-2002-paperback",
       "image": "https://assets.hardcover.app/edition/32514569/29122a9d-8232-4116-ab8f-9a00110c3ef5.jpg",
+      "finishedAt": null
+    },
+    {
+      "title": "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
+      "author": "Martin Kleppmann",
+      "stars": null,
+      "review": null,
+      "url": "https://hardcover.app/books/designing-data-intensive-applications",
+      "image": "https://assets.hardcover.app/edition/30680667/76334519f991752abcc819a7fc68b335aec0876a.jpeg",
       "finishedAt": null
     }
   ],
