@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:03:20.546Z",
+  "updatedAt": "2026-12-17T22:13:05.616Z",
   "music": null,
   "films": [
     {
@@ -15,7 +15,7 @@
     {
       "title": "The Dark Knight",
       "year": "2008",
-      "stars": "★★★★",
+      "stars": "★★★★★",
       "rewatch": false,
       "review": "WHY SO SERIOUS???",
       "url": "https://letterboxd.com/destingollamudi/film/the-dark-knight/",
