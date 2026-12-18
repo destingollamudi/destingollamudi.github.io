@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-17T22:13:05.616Z",
+  "updatedAt": "2026-12-18T05:31:52.697Z",
   "music": null,
   "films": [
+    {
+      "title": "The Dark Knight Rises",
+      "year": "2012",
+      "stars": "★★★½",
+      "rewatch": false,
+      "review": "This review may contain spoilers. Kinda a whacky film. Nice ending though. Talia be like: “I avenged my father… 😵💀”. Has to be the weirdest death scene ever.",
+      "url": "https://letterboxd.com/destingollamudi/film/the-dark-knight-rises/",
+      "image": "https://a.ltrbxd.com/resized/film-poster/1/6/5/5/0/16550-the-dark-knight-rises-0-600-0-900-crop.jpg?v=a7db2d4314",
+      "watchedAt": "2026-12-17"
+    },
     {
       "title": "Batman Begins",
       "year": "2005",
