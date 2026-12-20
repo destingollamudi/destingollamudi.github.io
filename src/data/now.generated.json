@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-18T05:31:52.697Z",
+  "updatedAt": "2026-12-20T05:13:42.350Z",
   "music": null,
   "films": [
+    {
+      "title": "The Batman",
+      "year": "2022",
+      "stars": "★★★★",
+      "rewatch": true,
+      "review": "Although I enjoyed Bale’s Batman more, Pattinson’s is still good. Different younger version, which is a cool perspective. Riddler was a fun villain, with his dark Catholic imagery portraying himself as a divine punisher.",
+      "url": "https://letterboxd.com/destingollamudi/film/the-batman/",
+      "image": "https://a.ltrbxd.com/resized/film-poster/3/4/8/9/1/4/348914-the-batman-0-600-0-900-crop.jpg?v=ec12a8b7ce",
+      "watchedAt": "2026-12-19"
+    },
     {
       "title": "The Dark Knight Rises",
       "year": "2012",
