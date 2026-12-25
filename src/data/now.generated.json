@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-20T05:13:42.350Z",
+  "updatedAt": "2026-12-25T06:18:48.865Z",
   "music": null,
   "films": [
+    {
+      "title": "Elf",
+      "year": "2003",
+      "stars": "★★★★★",
+      "rewatch": true,
+      "review": "Such a classic",
+      "url": "https://letterboxd.com/destingollamudi/film/elf/",
+      "image": "https://a.ltrbxd.com/resized/sm/upload/na/qh/1q/84/lJqIgDqRr3nw3PiGu7ESCANCs9I-0-600-0-900-crop.jpg?v=fa8da1bae4",
+      "watchedAt": "2026-12-24"
+    },
     {
       "title": "The Batman",
       "year": "2022",
@@ -91,16 +101,6 @@
       "url": "https://letterboxd.com/destingollamudi/film/spider-man-brand-new-day/",
       "image": "https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-600-0-900-crop.jpg?v=ebe6beb4fc",
       "watchedAt": "2026-08-04"
-    },
-    {
-      "title": "Dead Poets Society",
-      "year": "1989",
-      "stars": "★★",
-      "rewatch": false,
-      "review": null,
-      "url": "https://letterboxd.com/destingollamudi/film/dead-poets-society/",
-      "image": "https://a.ltrbxd.com/resized/film-poster/5/1/8/4/6/51846-dead-poets-society-0-600-0-900-crop.jpg?v=9273e8acf7",
-      "watchedAt": "2026-02-12"
     }
   ],
   "reading": [
@@ -139,7 +139,7 @@
       "stars": "★★★★★",
       "review": "My short review: Leo XIII brilliantly through the Catholic tradition navigates the complex topic of labor and capital in the aftermath of the first wave of the industrial revolution. Inspired by heavily by St. Thomas Aquinas he draws from natural reason and philosophy from the c…",
       "url": "https://hardcover.app/books/rerum-novarum",
-      "image": "https://assets.hardcover.app/external_data/60481715/da257f8a38c60d33005bcd36db974226a79aa0e2.jpeg",
+      "image": "https://assets.hardcover.app/external_data/5019698/e6530ba9257d12dfc81a0607b2a553499a9cea06.jpeg",
       "finishedAt": "2026-08-28"
     }
   ],
