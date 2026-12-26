@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:18:48.865Z",
+  "updatedAt": "2026-12-26T06:06:07.032Z",
   "music": null,
   "films": [
     {
@@ -104,6 +104,15 @@
     }
   ],
   "reading": [
+    {
+      "title": "How to Win at Chess: The Ultimate Guide for Beginners and Beyond",
+      "author": "Levy Rozman",
+      "stars": null,
+      "review": null,
+      "url": "https://hardcover.app/books/how-to-win-at-chess-the-ultimate-guide-for-beginners-and-beyond",
+      "image": "https://assets.hardcover.app/external_data/2631900/543a7ee8a6d292ab1e0b08f75476a98b02b1fa62.jpeg",
+      "finishedAt": null
+    },
     {
       "title": "Confessions by Saint Augustine, Pine-Coffin, R. S. (2002) Paperback",
       "author": "Augustine of Hippo",
